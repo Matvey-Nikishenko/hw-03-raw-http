@@ -1,0 +1,11 @@
+# TLS material (generate locally, never commit)
+*.pem
+*.key
+certs/*.pem
+certs/*.key
+
+# Node / OS
+node_modules/
+.DS_Store
+.env
+*.log
